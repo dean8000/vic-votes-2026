@@ -3477,23 +3477,27 @@
           "party": "Labor"
         },
         {
-          "name": "Renee Heath",
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Renee",
           "party": "Coalition"
         },
         {
-          "name": "Melina Bath",
+          "name": "Heath* Melina",
           "party": "Coalition"
         },
         {
-          "name": "Matt Green",
+          "name": "Bath Matt",
           "party": "Coalition"
         },
         {
-          "name": "Barry Besanko",
+          "name": "Green Barry",
           "party": "Coalition"
         },
         {
-          "name": "Richard Clark",
+          "name": "Besanko Richard",
+          "party": "Coalition"
+        },
+        {
+          "name": "Clark",
           "party": "Coalition"
         },
         {
@@ -3533,15 +3537,19 @@
           "party": "DLP"
         },
         {
-          "name": "Clay Esler",
+          "name": "style=\\\"background:#FFC7A8\\\"</span>\"},{\"html\":\"\"}]]}'> Clay",
           "party": "One Nation"
         },
         {
-          "name": "Neil Davison",
+          "name": "Esler* Neil",
           "party": "One Nation"
         },
         {
-          "name": "John De Wacht",
+          "name": "Davison John",
+          "party": "One Nation"
+        },
+        {
+          "name": "De Wacht",
           "party": "One Nation"
         },
         {
@@ -3590,63 +3598,75 @@
       "label": "North-Eastern Metropolitan Region",
       "candidates": [
         {
-          "name": "Ryan Batchelor",
+          "name": "style=\\\"background:#FFB6B6\\\"</span>\"},{\"html\":\"\"}]]}'> Ryan",
           "party": "Labor"
         },
         {
-          "name": "James Gan",
+          "name": "Batchelor* James",
           "party": "Labor"
         },
         {
-          "name": "Rana Javed",
+          "name": "Gan Rana",
           "party": "Labor"
         },
         {
-          "name": "Donna MacKinnon",
+          "name": "Javed Donna",
           "party": "Labor"
         },
         {
-          "name": "Maree Simmons",
+          "name": "MacKinnon Maree",
           "party": "Labor"
         },
         {
-          "name": "Richard Welch",
+          "name": "Simmons",
+          "party": "Labor"
+        },
+        {
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Richard",
           "party": "Liberal"
         },
         {
-          "name": "Deirdre Diamante",
+          "name": "Welch* Deirdre",
           "party": "Liberal"
         },
         {
-          "name": "John Pyrros",
+          "name": "Diamante* John",
           "party": "Liberal"
         },
         {
-          "name": "Sue Leidler",
+          "name": "Pyrros Sue",
           "party": "Liberal"
         },
         {
-          "name": "David Solly",
+          "name": "Leidler David",
           "party": "Liberal"
         },
         {
-          "name": "Aiv Puglielli",
+          "name": "Solly",
+          "party": "Liberal"
+        },
+        {
+          "name": "style=\\\"background:#76FF7A\\\"</span>\"},{\"html\":\"\"}]]}'> Aiv",
           "party": "Greens"
         },
         {
-          "name": "Sophia Sun",
+          "name": "Puglielli* Sophia",
           "party": "Greens"
         },
         {
-          "name": "Peter Gallagher",
+          "name": "Sun Peter",
           "party": "Greens"
         },
         {
-          "name": "Mohamud Hersi",
+          "name": "Gallagher Mohamud",
           "party": "Greens"
         },
         {
-          "name": "Liezl Shnookal",
+          "name": "Hersi Liezl",
+          "party": "Greens"
+        },
+        {
+          "name": "Shnookal",
           "party": "Greens"
         },
         {
@@ -3759,63 +3779,75 @@
       "label": "Northern Metropolitan Region",
       "candidates": [
         {
-          "name": "Sheena Watt",
+          "name": "style=\\\"background:#FFB6B6\\\"</span>\"},{\"html\":\"\"}]]}'> Sheena",
           "party": "Labor"
         },
         {
-          "name": "Tom McIntosh",
+          "name": "Watt* Tom",
           "party": "Labor"
         },
         {
-          "name": "Sainab Sheikh",
+          "name": "McIntosh Sainab",
           "party": "Labor"
         },
         {
-          "name": "Praveen Komaragiri",
+          "name": "Sheikh Praveen",
           "party": "Labor"
         },
         {
-          "name": "Dan Cairnes",
+          "name": "Komaragiri Dan",
           "party": "Labor"
         },
         {
-          "name": "Evan Mulholland",
+          "name": "Cairnes",
+          "party": "Labor"
+        },
+        {
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Evan",
           "party": "Liberal"
         },
         {
-          "name": "Bernadette Khoury",
+          "name": "Mulholland* Bernadette",
           "party": "Liberal"
         },
         {
-          "name": "Shankar Dharel",
+          "name": "Khoury Shankar",
           "party": "Liberal"
         },
         {
-          "name": "Usman Ghani",
+          "name": "Dharel Usman",
           "party": "Liberal"
         },
         {
-          "name": "Mark Briers",
+          "name": "Ghani Mark",
           "party": "Liberal"
         },
         {
-          "name": "Anasina Gray-Barberio",
+          "name": "Briers",
+          "party": "Liberal"
+        },
+        {
+          "name": "style=\\\"background:#76FF7A\\\"</span>\"},{\"html\":\"\"}]]}'> Anasina",
           "party": "Greens"
         },
         {
-          "name": "Sam Drummond",
+          "name": "Gray-Barberio* Sam",
           "party": "Greens"
         },
         {
-          "name": "Tara Burnett",
+          "name": "Drummond Tara",
           "party": "Greens"
         },
         {
-          "name": "Hannah Thomas",
+          "name": "Burnett Hannah",
           "party": "Greens"
         },
         {
-          "name": "Tim Sheehan",
+          "name": "Thomas Tim",
+          "party": "Greens"
+        },
+        {
+          "name": "Sheehan",
           "party": "Greens"
         },
         {
@@ -3940,23 +3972,27 @@
       "label": "Northern Victoria Region",
       "candidates": [
         {
-          "name": "Steve Brooks",
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Steve",
           "party": "Coalition"
         },
         {
-          "name": "Gaelle Broad",
+          "name": "Brooks* Gaelle",
           "party": "Coalition"
         },
         {
-          "name": "Amanda Millar",
+          "name": "Broad Amanda",
           "party": "Coalition"
         },
         {
-          "name": "Chad Muller",
+          "name": "Millar Chad",
           "party": "Coalition"
         },
         {
-          "name": "Brad Hearn",
+          "name": "Muller Brad",
+          "party": "Coalition"
+        },
+        {
+          "name": "Hearn",
           "party": "Coalition"
         },
         {
@@ -4016,15 +4052,19 @@
           "party": "Legalise Cannabis"
         },
         {
-          "name": "Rikkie-Lee Tyrrell",
+          "name": "style=\\\"background:#FFC7A8\\\"</span>\"},{\"html\":\"\"}]]}'> Rikkie-Lee",
           "party": "One Nation"
         },
         {
-          "name": "Athol Thomas",
+          "name": "Tyrrell* Athol",
           "party": "One Nation"
         },
         {
-          "name": "Luke Sorenson",
+          "name": "Thomas* Luke",
+          "party": "One Nation"
+        },
+        {
+          "name": "Sorenson",
           "party": "One Nation"
         },
         {
@@ -4093,47 +4133,51 @@
       "label": "South-Eastern Metropolitan Region",
       "candidates": [
         {
-          "name": "Lee Tarlamis",
+          "name": "style=\\\"background:#FFB6B6\\\"</span>\"},{\"html\":\"\"}]]}'> Lee",
           "party": "Labor"
         },
         {
-          "name": "Michael Galea",
+          "name": "Tarlamis* Michael",
           "party": "Labor"
         },
         {
-          "name": "Ram Moti",
+          "name": "Galea Ram",
           "party": "Labor"
         },
         {
-          "name": "Soheang Pak",
+          "name": "Moti Soheang",
           "party": "Labor"
         },
         {
-          "name": "Thanh Von",
+          "name": "Pak Thanh",
           "party": "Labor"
         },
         {
-          "name": "Tran",
+          "name": "Von Tran",
           "party": "Labor"
         },
         {
-          "name": "Phillip Pease",
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Phillip",
           "party": "Liberal"
         },
         {
-          "name": "Ann-Marie Hermans",
+          "name": "Pease* Ann-Marie",
           "party": "Liberal"
         },
         {
-          "name": "Scott Fenner",
+          "name": "Hermans Scott",
           "party": "Liberal"
         },
         {
-          "name": "Marcus Fernandez",
+          "name": "Fenner Marcus",
           "party": "Liberal"
         },
         {
-          "name": "Salini Vipinkumar",
+          "name": "Fernandez Salini",
+          "party": "Liberal"
+        },
+        {
+          "name": "Vipinkumar",
           "party": "Liberal"
         },
         {
@@ -4181,15 +4225,19 @@
           "party": "DLP"
         },
         {
-          "name": "Colleen Harkin",
+          "name": "style=\\\"background:#FFC7A8\\\"</span>\"},{\"html\":\"\"}]]}'> Colleen",
           "party": "One Nation"
         },
         {
-          "name": "Geoff Goddard",
+          "name": "Harkin* Geoff",
           "party": "One Nation"
         },
         {
-          "name": "Leo Panetta",
+          "name": "Goddard Leo",
+          "party": "One Nation"
+        },
+        {
+          "name": "Panetta",
           "party": "One Nation"
         },
         {
@@ -4246,63 +4294,75 @@
       "label": "Southern Metropolitan Region",
       "candidates": [
         {
-          "name": "David Davis",
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> David",
           "party": "Liberal"
         },
         {
-          "name": "Georgie Crozier",
+          "name": "Davis* Georgie",
           "party": "Liberal"
         },
         {
-          "name": "Xavier Boffa",
+          "name": "Crozier* Xavier",
           "party": "Liberal"
         },
         {
-          "name": "Jamie Bell",
+          "name": "Boffa Jamie",
           "party": "Liberal"
         },
         {
-          "name": "Jasmine Perera",
+          "name": "Bell Jasmine",
           "party": "Liberal"
         },
         {
-          "name": "John Berger",
+          "name": "Perera",
+          "party": "Liberal"
+        },
+        {
+          "name": "style=\\\"background:#FFB6B6\\\"</span>\"},{\"html\":\"\"}]]}'> John",
           "party": "Labor"
         },
         {
-          "name": "Louise Crawford",
+          "name": "Berger* Louise",
           "party": "Labor"
         },
         {
-          "name": "Virginia Wills",
+          "name": "Crawford Virginia",
           "party": "Labor"
         },
         {
-          "name": "Gavin Douch",
+          "name": "Wills Gavin",
           "party": "Labor"
         },
         {
-          "name": "Phillip Cole",
+          "name": "Douch Phillip",
           "party": "Labor"
         },
         {
-          "name": "Katherine Copsey",
+          "name": "Cole",
+          "party": "Labor"
+        },
+        {
+          "name": "style=\\\"background:#76FF7A\\\"</span>\"},{\"html\":\"\"}]]}'> Katherine",
           "party": "Greens"
         },
         {
-          "name": "Rachel Iampolski",
+          "name": "Copsey* Rachel",
           "party": "Greens"
         },
         {
-          "name": "Jeff Kissubi",
+          "name": "Iampolski Jeff",
           "party": "Greens"
         },
         {
-          "name": "Kim Samiotis",
+          "name": "Kissubi Kim",
           "party": "Greens"
         },
         {
-          "name": "Joshua Weaver",
+          "name": "Samiotis Joshua",
+          "party": "Greens"
+        },
+        {
+          "name": "Weaver",
           "party": "Greens"
         },
         {
@@ -4375,47 +4435,51 @@
       "label": "Western Metropolitan Region",
       "candidates": [
         {
-          "name": "Lizzie Blandthorn",
+          "name": "style=\\\"background:#FFB6B6\\\"</span>\"},{\"html\":\"\"}]]}'> Lizzie",
           "party": "Labor"
         },
         {
-          "name": "Ingrid Stitt",
+          "name": "Blandthorn* Ingrid",
           "party": "Labor"
         },
         {
-          "name": "Cuc Lam",
+          "name": "Stitt Cuc",
           "party": "Labor"
         },
         {
-          "name": "Sara Ibrahim",
+          "name": "Lam Sara",
           "party": "Labor"
         },
         {
-          "name": "Kim Travers",
+          "name": "Ibrahim Kim",
           "party": "Labor"
         },
         {
-          "name": "Roshena Campbell",
+          "name": "Travers",
+          "party": "Labor"
+        },
+        {
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Roshena",
           "party": "Liberal"
         },
         {
-          "name": "Trung Luu",
+          "name": "Campbell* Trung",
           "party": "Liberal"
         },
         {
-          "name": "Satish Patel",
+          "name": "Luu Satish",
           "party": "Liberal"
         },
         {
-          "name": "Shwetha Narayanan",
+          "name": "Patel Shwetha",
           "party": "Liberal"
         },
         {
-          "name": "Daniel Maduok",
+          "name": "Narayanan Daniel",
           "party": "Liberal"
         },
         {
-          "name": "Geng",
+          "name": "Maduok Geng",
           "party": "Liberal"
         },
         {
@@ -4584,43 +4648,51 @@
           "party": "Labor"
         },
         {
-          "name": "Bev McArthur",
+          "name": "style=\\\"background:#B6CDFB\\\"</span>\"},{\"html\":\"\"}]]}'> Bev",
           "party": "Coalition"
         },
         {
-          "name": "Graham Watt",
+          "name": "McArthur* Graham",
           "party": "Coalition"
         },
         {
-          "name": "Robert Letts",
+          "name": "Watt Robert",
           "party": "Coalition"
         },
         {
-          "name": "Ellie Read",
+          "name": "Letts Ellie",
           "party": "Coalition"
         },
         {
-          "name": "Melody Steed",
+          "name": "Read Melody",
           "party": "Coalition"
         },
         {
-          "name": "Sarah Mansfield",
+          "name": "Steed",
+          "party": "Coalition"
+        },
+        {
+          "name": "style=\\\"background:#76FF7A\\\"</span>\"},{\"html\":\"\"}]]}'> Sarah",
           "party": "Greens"
         },
         {
-          "name": "Belinda Coats",
+          "name": "Mansfield* Belinda",
           "party": "Greens"
         },
         {
-          "name": "Steve Veale",
+          "name": "Coats Steve",
           "party": "Greens"
         },
         {
-          "name": "Aleisha Smith",
+          "name": "Veale Aleisha",
           "party": "Greens"
         },
         {
-          "name": "Heaven Van Asperen",
+          "name": "Smith Heaven",
+          "party": "Greens"
+        },
+        {
+          "name": "Van Asperen",
           "party": "Greens"
         },
         {
@@ -4648,15 +4720,19 @@
           "party": "Libertarian"
         },
         {
-          "name": "Chris Burson",
+          "name": "style=\\\"background:#FFC7A8\\\"</span>\"},{\"html\":\"\"}]]}'> Chris",
           "party": "One Nation"
         },
         {
-          "name": "Vaughan Williams",
+          "name": "Burson* Vaughan",
           "party": "One Nation"
         },
         {
-          "name": "Jason Oosthuizen",
+          "name": "Williams Jason",
+          "party": "One Nation"
+        },
+        {
+          "name": "Oosthuizen",
           "party": "One Nation"
         },
         {
