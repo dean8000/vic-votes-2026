@@ -1,8 +1,8 @@
 {
-  "refreshed_on": "2026-12-14",
+  "refreshed_on": "2026-12-15",
   "polls_tracked": 30,
   "aggregate": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "n_polls": 5,
     "tpp_labor": 41.9,
     "tpp_coalition": 58.1,
@@ -15,8 +15,8 @@
       "Others": 10.2
     }
   },
-  "candidates_total": 1113,
-  "candidates_with_bio": 698,
+  "candidates_total": 1140,
+  "candidates_with_bio": 638,
   "projection_flips": 40,
   "projection_in_play": 5
 }
